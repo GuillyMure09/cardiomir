@@ -1,0 +1,3042 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кардио❤️мир — Наталья Биктулова | Кардиолог, аритмолог</title>
+    <meta name="description" content="Практикующий врач-кардиолог Наталья Биктулова. Онлайн-консультации, разбор анализов, подбор терапии. Доказательная медицина. 17+ лет опыта.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ============================================
+           RESET & BASE
+           ============================================ */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --white: #FFFFFF;
+            --red: #E63946;
+            --red-dark: #C62833;
+            --red-light: rgba(230, 57, 70, 0.1);
+            --navy: #1D3557;
+            --navy-deep: #152844;
+            --blue: #457B9D;
+            --blue-light: #5A9BBD;
+            --mint: #F1FAEE;
+            --gray-50: #F8F9FA;
+            --gray-100: #E9ECEF;
+            --gray-200: #DEE2E6;
+            --gray-400: #ADB5BD;
+            --gray-600: #6C757D;
+            --gray-800: #343A40;
+            --gray-900: #212529;
+            --shadow-sm: 0 2px 8px rgba(29, 53, 87, 0.08);
+            --shadow-md: 0 8px 30px rgba(29, 53, 87, 0.12);
+            --shadow-lg: 0 20px 60px rgba(29, 53, 87, 0.15);
+            --shadow-red: 0 8px 30px rgba(230, 57, 70, 0.3);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Source Sans 3', 'Source Sans Pro', sans-serif;
+            color: var(--gray-900);
+            background: var(--white);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ============================================
+           SCROLLBAR
+           ============================================ */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--mint); }
+        ::-webkit-scrollbar-thumb { background: var(--blue); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--navy); }
+
+        /* ============================================
+           HEADER
+           ============================================ */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            transition: var(--transition);
+            background: transparent;
+        }
+
+        .header.scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 10px 0;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.25rem;
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .header.scrolled .logo {
+            color: var(--navy);
+        }
+
+        .logo-heart {
+            width: 36px;
+            height: 36px;
+            background: var(--red);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: heartbeat 2s ease-in-out infinite;
+        }
+
+        .logo-heart svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--white);
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            15% { transform: scale(1.15); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.1); }
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav a {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.85);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .header.scrolled .nav a {
+            color: var(--gray-600);
+        }
+
+        .nav a:hover {
+            color: var(--white);
+        }
+
+        .header.scrolled .nav a:hover {
+            color: var(--navy);
+        }
+
+        .nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--red);
+            transition: var(--transition);
+        }
+
+        .nav a:hover::after {
+            width: 100%;
+        }
+
+        .header-cta {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            background: var(--red);
+            color: var(--white) !important;
+            padding: 10px 24px;
+            border-radius: 50px;
+            transition: var(--transition);
+            opacity: 1 !important;
+        }
+
+        .header-cta::after {
+            display: none !important;
+        }
+
+        .header-cta:hover {
+            background: var(--red-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-red);
+        }
+
+        /* Mobile burger */
+        .burger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1001;
+            background: none;
+            border: none;
+            padding: 4px;
+        }
+
+        .burger span {
+            width: 26px;
+            height: 2.5px;
+            background: var(--white);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        .header.scrolled .burger span {
+            background: var(--navy);
+        }
+
+        .burger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .burger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .burger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* ============================================
+           HERO
+           ============================================ */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 50%, #0D1F3C 100%);
+            overflow: hidden;
+            padding: 120px 0 80px;
+        }
+
+        .hero-bg-pattern {
+            position: absolute;
+            inset: 0;
+            opacity: 0.05;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(230, 57, 70, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(69, 123, 157, 0.3) 0%, transparent 50%);
+        }
+
+        /* ECG Line Canvas */
+        .ecg-canvas {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 200px;
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 720px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(230, 57, 70, 0.15);
+            border: 1px solid rgba(230, 57, 70, 0.3);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.8rem;
+            color: var(--red);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 28px;
+        }
+
+        .hero-badge .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--red);
+            border-radius: 50%;
+            animation: pulseDot 2s ease-in-out infinite;
+        }
+
+        @keyframes pulseDot {
+            0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(230, 57, 70, 0.4); }
+            50% { opacity: 0.7; box-shadow: 0 0 0 8px rgba(230, 57, 70, 0); }
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5.5vw, 3.8rem);
+            font-weight: 900;
+            color: var(--white);
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(135deg, var(--red), #FF6B7A);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.05rem, 2vw, 1.25rem);
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 40px;
+            max-width: 560px;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 16px 36px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background: var(--red);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .btn-primary:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-red);
+        }
+
+        /* Pulse ring animation on primary button */
+        .btn-pulse {
+            position: relative;
+        }
+
+        .btn-pulse::after {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50px;
+            border: 2px solid var(--red);
+            animation: btnPulse 2.5s ease-out infinite;
+        }
+
+        @keyframes btnPulse {
+            0% { transform: scale(1); opacity: 0.6; }
+            100% { transform: scale(1.08); opacity: 0; }
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--white);
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .btn-navy {
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .btn-navy:hover {
+            background: var(--navy-deep);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(29, 53, 87, 0.3);
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 48px;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero-stat {
+            text-align: left;
+        }
+
+        .hero-stat-number {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 2.5rem;
+            color: var(--white);
+            line-height: 1;
+        }
+
+        .hero-stat-number small {
+            font-size: 0.5em;
+            color: var(--red);
+        }
+
+        .hero-stat-label {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 4px;
+            font-weight: 400;
+        }
+
+        /* Decorative ECG line (SVG overlay between sections) */
+        .ecg-divider {
+            position: relative;
+            width: 100%;
+            height: 60px;
+            overflow: hidden;
+        }
+
+        .ecg-divider svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .ecg-divider .ecg-path {
+            stroke: var(--red);
+            stroke-width: 2;
+            fill: none;
+            stroke-dasharray: 2000;
+            stroke-dashoffset: 2000;
+            transition: stroke-dashoffset 2s ease-in-out;
+        }
+
+        .ecg-divider.visible .ecg-path {
+            stroke-dashoffset: 0;
+        }
+
+        /* ============================================
+           SECTION COMMON
+           ============================================ */
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 640px;
+            margin: 0 auto 64px;
+        }
+
+        .section-label {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--red);
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            color: var(--navy);
+            margin-bottom: 20px;
+            letter-spacing: -0.02em;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--gray-600);
+            line-height: 1.8;
+        }
+
+        /* Reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+
+        /* ============================================
+           ABOUT SECTION
+           ============================================ */
+        .about {
+            background: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-visual {
+            position: relative;
+        }
+
+        .about-photo-wrapper {
+            position: relative;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-photo {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+            aspect-ratio: 4 / 5;
+        }
+
+        .about-photo-accent {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 40%;
+            background: linear-gradient(to top, rgba(29, 53, 87, 0.5) 0%, transparent 100%);
+            pointer-events: none;
+        }
+
+        .about-floating-badge {
+            position: absolute;
+            bottom: -20px;
+            right: 30px;
+            background: var(--white);
+            border-radius: 16px;
+            padding: 16px 24px;
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 2;
+        }
+
+        .about-floating-badge .rating {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--navy);
+        }
+
+        .about-floating-badge .stars {
+            display: flex;
+            gap: 2px;
+        }
+
+        .about-floating-badge .star {
+            color: #FFC107;
+            font-size: 1rem;
+        }
+
+        .about-floating-badge .rating-text {
+            font-size: 0.75rem;
+            color: var(--gray-600);
+        }
+
+        .about-text h2 {
+            font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+            color: var(--navy);
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+
+        .about-text h2 span {
+            color: var(--red);
+        }
+
+        .about-description {
+            font-size: 1.05rem;
+            color: var(--gray-600);
+            margin-bottom: 32px;
+            line-height: 1.9;
+        }
+
+        .about-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 36px;
+        }
+
+        .about-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            font-size: 1rem;
+            color: var(--gray-800);
+        }
+
+        .about-features li .check {
+            flex-shrink: 0;
+            width: 28px;
+            height: 28px;
+            background: var(--red-light);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 2px;
+        }
+
+        .about-features li .check svg {
+            width: 14px;
+            height: 14px;
+            stroke: var(--red);
+            stroke-width: 2.5;
+            fill: none;
+        }
+
+        /* ============================================
+           SPECIALIZATIONS (What I treat)
+           ============================================ */
+        .specializations {
+            background: var(--mint);
+        }
+
+        .spec-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .spec-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 36px 28px;
+            transition: var(--transition);
+            border: 1px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .spec-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--red), var(--blue));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .spec-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .spec-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--gray-100);
+        }
+
+        .spec-icon {
+            width: 56px;
+            height: 56px;
+            background: var(--red-light);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            transition: var(--transition);
+        }
+
+        .spec-card:hover .spec-icon {
+            background: var(--red);
+        }
+
+        .spec-icon svg {
+            width: 26px;
+            height: 26px;
+            stroke: var(--red);
+            fill: none;
+            stroke-width: 1.8;
+            transition: var(--transition);
+        }
+
+        .spec-card:hover .spec-icon svg {
+            stroke: var(--white);
+        }
+
+        .spec-card h3 {
+            font-size: 1.15rem;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .spec-card p {
+            font-size: 0.92rem;
+            color: var(--gray-600);
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           SERVICES
+           ============================================ */
+        .services {
+            background: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 44px 36px;
+            border: 1px solid var(--gray-200);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            border-color: var(--red);
+            box-shadow: var(--shadow-md);
+        }
+
+        .service-card.featured {
+            background: linear-gradient(135deg, var(--navy), var(--navy-deep));
+            border-color: transparent;
+            color: var(--white);
+        }
+
+        .service-card.featured:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-tag {
+            display: inline-block;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 6px 16px;
+            border-radius: 50px;
+            background: var(--red-light);
+            color: var(--red);
+            margin-bottom: 20px;
+        }
+
+        .service-card.featured .service-tag {
+            background: rgba(230, 57, 70, 0.2);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 14px;
+            color: var(--navy);
+        }
+
+        .service-card.featured h3 {
+            color: var(--white);
+        }
+
+        .service-card .service-desc {
+            font-size: 0.95rem;
+            color: var(--gray-600);
+            margin-bottom: 24px;
+            line-height: 1.75;
+        }
+
+        .service-card.featured .service-desc {
+            color: rgba(255, 255, 255, 0.65);
+        }
+
+        .service-includes {
+            list-style: none;
+            margin-bottom: 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .service-includes li {
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--gray-800);
+        }
+
+        .service-card.featured .service-includes li {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .service-includes li::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--red);
+            flex-shrink: 0;
+        }
+
+        .service-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding-top: 24px;
+            border-top: 1px solid var(--gray-100);
+        }
+
+        .service-card.featured .service-bottom {
+            border-top-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .service-price {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.75rem;
+            color: var(--navy);
+        }
+
+        .service-card.featured .service-price {
+            color: var(--white);
+        }
+
+        .service-price small {
+            font-size: 0.5em;
+            font-weight: 500;
+            color: var(--gray-400);
+        }
+
+        .service-card.featured .service-price small {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .btn-service {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 14px 28px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--red);
+            color: var(--white);
+        }
+
+        .btn-service:hover {
+            background: var(--red-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-red);
+        }
+
+        .btn-service-outline {
+            background: transparent;
+            border: 2px solid var(--red);
+            color: var(--red);
+        }
+
+        .btn-service-outline:hover {
+            background: var(--red);
+            color: var(--white);
+        }
+
+        /* Clinic addresses inside service card */
+        .clinic-addresses {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-bottom: 20px;
+            padding: 16px;
+            background: var(--gray-50);
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--gray-100);
+        }
+
+        .clinic-item {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .clinic-item + .clinic-item {
+            padding-top: 14px;
+            border-top: 1px solid var(--gray-200);
+        }
+
+        .clinic-name {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--navy);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .clinic-addr {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+            padding-left: 24px;
+        }
+
+        .clinic-phone {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: var(--red);
+            padding-left: 24px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition);
+        }
+
+        .clinic-phone svg {
+            width: 13px;
+            height: 13px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .clinic-phone:hover {
+            color: var(--red-dark);
+            text-decoration: underline;
+        }
+
+        @media (min-width: 1025px) {
+            .service-card.span-full {
+                grid-column: 1 / -1;
+            }
+            .service-card.span-full .service-includes {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 12px 32px;
+            }
+        }
+
+        /* Dual-button (Записаться with TG + Max icons) */
+        .cta-dual {
+            display: inline-flex;
+            align-items: stretch;
+            border-radius: 50px;
+            overflow: hidden;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+            max-width: 100%;
+            isolation: isolate;
+            -webkit-mask-image: -webkit-radial-gradient(white, black);
+        }
+
+        .cta-dual-label {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 11px 18px;
+            background: var(--navy);
+            color: var(--white);
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-card.featured .cta-dual-label {
+            background: rgba(255, 255, 255, 0.16);
+        }
+
+        .cta-dual-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 11px 15px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.78rem;
+            color: var(--white);
+            transition: var(--transition);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .cta-dual-btn.tg-btn {
+            background: #2AABEE;
+        }
+        .cta-dual-btn.tg-btn:hover {
+            background: #229ED9;
+        }
+
+        .cta-dual-btn.max-btn {
+            background: linear-gradient(135deg, #8B5CF6, #3B82F6);
+        }
+        .cta-dual-btn.max-btn:hover {
+            background: linear-gradient(135deg, #7C3AED, #2563EB);
+        }
+
+        .cta-dual-btn svg {
+            width: 16px;
+            height: 16px;
+            fill: var(--white);
+            flex-shrink: 0;
+        }
+
+        /* ============================================
+           HOW IT WORKS
+           ============================================ */
+        .how-it-works {
+            background: linear-gradient(135deg, var(--navy), var(--navy-deep));
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .how-it-works::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(circle at 10% 90%, rgba(230, 57, 70, 0.1) 0%, transparent 50%),
+                              radial-gradient(circle at 90% 10%, rgba(69, 123, 157, 0.1) 0%, transparent 50%);
+        }
+
+        .how-it-works .section-label {
+            color: var(--red);
+        }
+
+        .how-it-works .section-title {
+            color: var(--white);
+        }
+
+        .how-it-works .section-subtitle {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-card {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: rgba(230, 57, 70, 0.15);
+            border: 2px solid rgba(230, 57, 70, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.25rem;
+            color: var(--red);
+            margin: 0 auto 24px;
+            transition: var(--transition);
+        }
+
+        .step-card:hover .step-number {
+            background: var(--red);
+            color: var(--white);
+            border-color: var(--red);
+            transform: scale(1.1);
+        }
+
+        .step-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+        }
+
+        .step-card p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.7;
+        }
+
+        /* Connector line between steps */
+        .step-card:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            top: 32px;
+            right: -16px;
+            width: 32px;
+            height: 2px;
+            background: linear-gradient(90deg, rgba(230, 57, 70, 0.4), rgba(230, 57, 70, 0.1));
+        }
+
+        /* ============================================
+           REVIEWS
+           ============================================ */
+        .reviews {
+            background: var(--mint);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .review-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 36px 28px;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .review-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .review-quote {
+            position: absolute;
+            top: 20px;
+            right: 24px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--red-light);
+            line-height: 1;
+        }
+
+        .review-stars {
+            display: flex;
+            gap: 3px;
+            margin-bottom: 18px;
+        }
+
+        .review-stars .star {
+            color: #FFC107;
+            font-size: 0.9rem;
+        }
+
+        .review-text {
+            font-size: 0.95rem;
+            color: var(--gray-800);
+            line-height: 1.8;
+            margin-bottom: 24px;
+            font-style: italic;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding-top: 20px;
+            border-top: 1px solid var(--gray-100);
+        }
+
+        .review-avatar {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--blue), var(--navy));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--white);
+            font-size: 0.9rem;
+        }
+
+        .review-author-name {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--navy);
+        }
+
+        .review-author-detail {
+            font-size: 0.8rem;
+            color: var(--gray-400);
+            margin-top: 2px;
+        }
+
+        /* ============================================
+           FAQ
+           ============================================ */
+        .faq {
+            background: var(--white);
+        }
+
+        .faq-list {
+            max-width: 780px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .faq-item {
+            background: var(--gray-50);
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            border: 1px solid var(--gray-100);
+            transition: var(--transition);
+        }
+
+        .faq-item.active {
+            border-color: var(--red);
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-question {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 22px 28px;
+            cursor: pointer;
+            gap: 16px;
+            user-select: none;
+        }
+
+        .faq-question h3 {
+            font-size: 1.05rem;
+            color: var(--navy);
+            font-weight: 600;
+        }
+
+        .faq-toggle {
+            flex-shrink: 0;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--red-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-toggle {
+            background: var(--red);
+            transform: rotate(45deg);
+        }
+
+        .faq-toggle svg {
+            width: 16px;
+            height: 16px;
+            stroke: var(--red);
+            stroke-width: 2.5;
+            fill: none;
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-toggle svg {
+            stroke: var(--white);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+        }
+
+        .faq-answer-inner {
+            padding: 0 28px 24px;
+            font-size: 0.95rem;
+            color: var(--gray-600);
+            line-height: 1.85;
+        }
+
+        /* ============================================
+           CTA SECTION
+           ============================================ */
+        .cta-section {
+            background: linear-gradient(135deg, var(--navy), var(--navy-deep));
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(230, 57, 70, 0.1) 0%, transparent 60%);
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .cta-heart {
+            width: 80px;
+            height: 80px;
+            background: rgba(230, 57, 70, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 32px;
+            animation: heartbeat 2s ease-in-out infinite;
+        }
+
+        .cta-heart svg {
+            width: 40px;
+            height: 40px;
+            fill: var(--red);
+        }
+
+        .cta-section h2 {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            color: var(--white);
+            margin-bottom: 20px;
+            letter-spacing: -0.02em;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        .cta-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* ============================================
+           FOOTER
+           ============================================ */
+        .footer {
+            background: #0D1520;
+            padding: 60px 0 32px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.8fr 1fr 1.3fr 1.1fr;
+            gap: 40px;
+            margin-bottom: 48px;
+        }
+
+        .footer-phone {
+            color: var(--red);
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 2px;
+            transition: var(--transition);
+        }
+
+        .footer-phone:hover {
+            color: #FF6B7A;
+        }
+
+        .footer-brand .logo {
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            line-height: 1.8;
+            max-width: 320px;
+        }
+
+        .footer-col h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-col ul a {
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .footer-col ul a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.82rem;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 12px;
+        }
+
+        .footer-social {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .footer-social:hover {
+            background: var(--red);
+        }
+
+        .footer-social svg {
+            width: 18px;
+            height: 18px;
+            fill: rgba(255, 255, 255, 0.6);
+            transition: var(--transition);
+        }
+
+        .footer-social:hover svg {
+            fill: var(--white);
+        }
+
+        /* ============================================
+           FLOATING CTA
+           ============================================ */
+        .floating-cta {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 999;
+            opacity: 0;
+            transform: scale(0.8) translateY(20px);
+            transition: var(--transition);
+            pointer-events: none;
+        }
+
+        .floating-cta.visible {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+            pointer-events: auto;
+        }
+
+        .floating-cta a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--red);
+            color: var(--white);
+            padding: 16px 28px;
+            border-radius: 50px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: var(--shadow-red);
+            transition: var(--transition);
+        }
+
+        .floating-cta a:hover {
+            background: var(--red-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(230, 57, 70, 0.4);
+        }
+
+        .floating-cta a svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--white);
+        }
+
+        /* ============================================
+           OFFER MODAL
+           ============================================ */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(13, 21, 32, 0.85);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            padding: 20px;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal {
+            background: var(--white);
+            border-radius: 20px;
+            max-width: 800px;
+            width: 100%;
+            max-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            transform: translateY(30px) scale(0.97);
+            transition: transform 0.4s ease;
+            overflow: hidden;
+        }
+
+        .modal-overlay.active .modal {
+            transform: translateY(0) scale(1);
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 32px;
+            border-bottom: 1px solid var(--gray-100);
+            flex-shrink: 0;
+        }
+
+        .modal-header h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.25rem;
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        .modal-close {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--gray-50);
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+
+        .modal-close:hover {
+            background: var(--red-light);
+        }
+
+        .modal-close svg {
+            width: 18px;
+            height: 18px;
+            stroke: var(--gray-600);
+            stroke-width: 2;
+            fill: none;
+        }
+
+        .modal-close:hover svg {
+            stroke: var(--red);
+        }
+
+        .modal-body {
+            padding: 32px;
+            overflow-y: auto;
+            flex: 1;
+            font-size: 0.92rem;
+            color: var(--gray-800);
+            line-height: 1.85;
+        }
+
+        .modal-body h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            color: var(--navy);
+            margin: 28px 0 12px;
+            font-weight: 700;
+        }
+
+        .modal-body h3:first-child {
+            margin-top: 0;
+        }
+
+        .modal-body p {
+            margin-bottom: 10px;
+        }
+
+        .modal-body ol, .modal-body ul {
+            margin: 8px 0 16px 20px;
+        }
+
+        .modal-body li {
+            margin-bottom: 6px;
+        }
+
+        .modal-body strong {
+            color: var(--navy);
+        }
+
+        @media (max-width: 768px) {
+            .modal-header { padding: 20px 20px; }
+            .modal-body { padding: 20px; }
+            .modal { max-height: 90vh; border-radius: 16px; }
+        }
+
+        /* ============================================
+           SOCIAL LINKS BAR (in CTA/footer area)
+           ============================================ */
+        .social-links-bar {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 28px;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 50px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 0.82rem;
+            color: rgba(255, 255, 255, 0.75);
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.3);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .social-link svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 480px) {
+            .social-link { padding: 8px 14px; font-size: 0.75rem; gap: 6px; }
+            .social-link svg { width: 16px; height: 16px; }
+        }
+
+        /* Mobile overlay nav */
+        .mobile-nav-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(13, 31, 60, 0.97);
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .mobile-nav-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .mobile-nav-links {
+            list-style: none;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .mobile-nav-links a {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .mobile-nav-links a:hover {
+            color: var(--red);
+        }
+
+        /* ============================================
+           RESPONSIVE
+           ============================================ */
+        @media (max-width: 1024px) {
+            .nav { display: none; }
+            .burger { display: flex; }
+            
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .spec-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .steps-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 40px;
+            }
+
+            .step-card::after {
+                display: none;
+            }
+
+            .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 72px 0;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 36px;
+            }
+
+            .hero {
+                padding: 100px 0 60px;
+                min-height: auto;
+            }
+
+            .hero-stats {
+                gap: 28px;
+                flex-wrap: wrap;
+            }
+
+            .hero-stat-number {
+                font-size: 2rem;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+            }
+
+            .hero-actions .btn {
+                text-align: center;
+                justify-content: center;
+            }
+
+            .spec-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .steps-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-bottom {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 16px;
+            }
+
+            .cta-dual {
+                width: 100%;
+                border-radius: 50px;
+            }
+
+            .cta-dual-label {
+                flex: 1;
+                justify-content: center;
+                padding: 12px 14px;
+                font-size: 0.85rem;
+            }
+
+            .cta-dual-btn {
+                flex: 0 0 auto;
+                padding: 12px 16px;
+                font-size: 0.78rem;
+            }
+
+            .btn-service {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .cta-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .cta-actions .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about-floating-badge {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                margin-top: 16px;
+                display: inline-flex;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container { padding: 0 16px; }
+            
+            .hero-badge { font-size: 0.7rem; padding: 6px 14px; }
+
+            .service-card { padding: 32px 24px; }
+
+            .cta-dual-label { padding: 11px 10px; font-size: 0.8rem; }
+            .cta-dual-btn { padding: 11px 12px; font-size: 0.74rem; }
+
+            .faq-question { padding: 18px 20px; }
+            .faq-answer-inner { padding: 0 20px 20px; }
+
+            .floating-cta { bottom: 16px; right: 16px; }
+            .floating-cta a { padding: 14px 22px; font-size: 0.82rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ======================== HEADER ======================== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <div class="logo-heart">
+                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                Кардио мир
+            </a>
+            <nav class="nav">
+                <a href="#about">О враче</a>
+                <a href="#specializations">Направления</a>
+                <a href="#services">Услуги</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#faq">Вопросы</a>
+                <a href="https://t.me/Cardio_Mir" target="_blank" class="header-cta">Telegram-канал</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile nav overlay -->
+    <div class="mobile-nav-overlay" id="mobileNav">
+        <ul class="mobile-nav-links">
+            <li><a href="#about" data-nav>О враче</a></li>
+            <li><a href="#specializations" data-nav>Направления</a></li>
+            <li><a href="#services" data-nav>Услуги</a></li>
+            <li><a href="#reviews" data-nav>Отзывы</a></li>
+            <li><a href="#faq" data-nav>Вопросы</a></li>
+            <li><a href="https://t.me/Cardio_Mir" target="_blank" data-nav>Telegram-канал</a></li>
+        </ul>
+    </div>
+
+    <!-- ======================== HERO ======================== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-pattern"></div>
+        <canvas class="ecg-canvas" id="ecgCanvas"></canvas>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    Практикующий врач-кардиолог
+                </div>
+                <h1>Ваше сердце заслуживает <span>настоящего эксперта</span></h1>
+                <p class="hero-subtitle">
+                    Кардиолог, аритмолог, липидолог и специалист по функциональной диагностике Наталья&nbsp;Биктулова. 
+                    Разберу вашу ситуацию, объясню каждый диагноз и подберу лечение — строго на основе доказательной медицины.
+                </p>
+                <div class="hero-actions">
+                    <a href="https://t.me/docbictulova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" class="btn btn-primary btn-pulse">
+                        Записаться на консультацию
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="https://t.me/Cardio_Mir" target="_blank" class="btn btn-outline">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        Читать канал
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">17<small>+</small></div>
+                        <div class="hero-stat-label">лет опыта</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">4.8</div>
+                        <div class="hero-stat-label">рейтинг врача</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">РКО</div>
+                        <div class="hero-stat-label">член общества</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ECG Divider -->
+    <div class="ecg-divider" data-ecg>
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path class="ecg-path" d="M0,30 L200,30 L230,30 L245,10 L260,50 L275,5 L290,55 L305,25 L320,35 L340,30 L540,30 L570,30 L585,12 L600,48 L615,8 L630,52 L645,28 L660,32 L680,30 L880,30 L910,30 L925,10 L940,50 L955,5 L970,55 L985,25 L1000,35 L1020,30 L1200,30 L1230,30 L1245,12 L1260,48 L1275,8 L1290,52 L1305,28 L1320,32 L1340,30 L1440,30"/>
+        </svg>
+    </div>
+
+    <!-- ======================== ABOUT ======================== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual reveal">
+                    <div class="about-photo-wrapper">
+                        <img src="photo.jpg" alt="Наталья Биктулова — врач-кардиолог" class="about-photo" loading="lazy">
+                        <div class="about-photo-accent"></div>
+                    </div>
+                    <div class="about-floating-badge">
+                        <div>
+                            <div class="rating">4.8</div>
+                            <div class="stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <div class="rating-text">на ПроДокторов</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="reveal">Врач, который <span>объясняет</span>, а&nbsp;не&nbsp;пугает</h2>
+                    <p class="about-description reveal reveal-delay-1">
+                        Сердечный диагноз — это не приговор, а задача, которую нужно грамотно решить. 
+                        Я помогаю пациентам разобраться в своём состоянии, понять результаты обследований 
+                        и выстроить лечение, которое действительно работает. Без «фуфломицинов», 
+                        без лишних назначений — только доказательная медицина.
+                    </p>
+                    <ul class="about-features reveal reveal-delay-2">
+                        <li>
+                            <span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+                            Опыт работы в отделении неотложной кардиологии регионального сосудистого центра
+                        </li>
+                        <li>
+                            <span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+                            Член Российского кардиологического общества, регулярное повышение квалификации
+                        </li>
+                        <li>
+                            <span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+                            Очный приём в Ульяновске и онлайн-консультации по всей России
+                        </li>
+                        <li>
+                            <span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+                            Подход на основе принципов доказательной медицины — никаких пустышек
+                        </li>
+                    </ul>
+                    <a href="https://t.me/Cardio_Mir" target="_blank" class="btn btn-navy reveal reveal-delay-3">
+                        Подписаться на канал
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SPECIALIZATIONS ======================== -->
+    <section class="section specializations" id="specializations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Направления</span>
+                <h2 class="section-title reveal reveal-delay-1">С чем я работаю каждый день</h2>
+                <p class="section-subtitle reveal reveal-delay-2">
+                    Диагностика, лечение и профилактика заболеваний сердечно-сосудистой системы — 
+                    от первой консультации до долгосрочного наблюдения
+                </p>
+            </div>
+            <div class="spec-grid">
+                <div class="spec-card reveal">
+                    <div class="spec-icon">
+                        <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Артериальная гипертензия</h3>
+                    <p>Подбор и коррекция антигипертензивной терапии, обучение самоконтролю давления, профилактика кризов</p>
+                </div>
+                <div class="spec-card reveal reveal-delay-1">
+                    <div class="spec-icon">
+                        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Нарушения ритма сердца</h3>
+                    <p>Диагностика и лечение аритмий: экстрасистолия, фибрилляция предсердий, тахикардия и другие нарушения</p>
+                </div>
+                <div class="spec-card reveal reveal-delay-2">
+                    <div class="spec-icon">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>Ишемическая болезнь сердца</h3>
+                    <p>Стенокардия, постинфарктная реабилитация, стратегия снижения сердечно-сосудистого риска</p>
+                </div>
+                <div class="spec-card reveal">
+                    <div class="spec-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Сердечная недостаточность</h3>
+                    <p>Комплексное ведение пациентов: подбор терапии, контроль симптомов, план реабилитации</p>
+                </div>
+                <div class="spec-card reveal reveal-delay-1">
+                    <div class="spec-icon">
+                        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    </div>
+                    <h3>Расшифровка обследований</h3>
+                    <p>Профессиональный разбор ЭКГ, Холтера, эхокардиографии и липидограммы простым языком</p>
+                </div>
+                <div class="spec-card reveal reveal-delay-2">
+                    <div class="spec-icon">
+                        <svg viewBox="0 0 24 24"><path d="M3 3v18h18" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Повышенный холестерин</h3>
+                    <p>Диагностика дислипидемии, оценка рисков, подбор терапии статинами и другими липидснижающими препаратами</p>
+                </div>
+                <div class="spec-card reveal reveal-delay-2">
+                    <div class="spec-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Профилактика и check-up</h3>
+                    <p>Оценка факторов риска, индивидуальная программа обследования, коррекция образа жизни и питания</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ECG Divider -->
+    <div class="ecg-divider" data-ecg>
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path class="ecg-path" d="M0,30 L300,30 L330,30 L345,10 L360,50 L375,5 L390,55 L405,25 L420,35 L440,30 L700,30 L730,30 L745,12 L760,48 L775,8 L790,52 L805,28 L820,32 L840,30 L1100,30 L1130,30 L1145,10 L1160,50 L1175,5 L1190,55 L1205,25 L1220,35 L1240,30 L1440,30"/>
+        </svg>
+    </div>
+
+    <!-- ======================== SERVICES ======================== -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Услуги</span>
+                <h2 class="section-title reveal reveal-delay-1">Формат работы, который подходит именно вам</h2>
+                <p class="section-subtitle reveal reveal-delay-2">
+                    Полноценная консультация кардиолога — в клинике или дистанционно. 
+                    Каждый приём включает детальный разбор вашей ситуации и понятный план действий.
+                </p>
+            </div>
+            <div class="services-grid">
+                <!-- Featured Service: Online -->
+                <div class="service-card featured reveal">
+                    <div class="service-tag">Популярное</div>
+                    <h3>Онлайн-консультация кардиолога</h3>
+                    <p class="service-desc">
+                        Полноценный дистанционный приём без привязки к городу. 
+                        Подключайтесь из любой точки России — через Telegram, WhatsApp или Zoom.
+                    </p>
+                    <ul class="service-includes">
+                        <li>Детальный разбор жалоб и анамнеза</li>
+                        <li>Расшифровка ЭКГ, анализов и обследований</li>
+                        <li>Подбор или коррекция лекарственной терапии</li>
+                        <li>Письменное заключение и план действий</li>
+                        <li>Ответы на все вопросы простым языком</li>
+                    </ul>
+                    <div class="service-bottom">
+                        <div class="service-price" data-price="online">от 1 800 ₽</div>
+                        <div class="cta-dual">
+                            <span class="cta-dual-label">Записаться</span>
+                            <a href="https://t.me/docbictulova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%20%C2%AB%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BA%D0%B0%D1%80%D0%B4%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B0%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn tg-btn" aria-label="Telegram">
+                                <svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                                TG
+                            </a>
+                            <a href="https://max.ru/:share?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82+%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0+%C2%AB%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F+%D0%BA%D0%B0%D1%80%D0%B4%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B0%C2%BB.+%D0%A5%D0%BE%D1%87%D1%83+%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C+%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn max-btn" aria-label="Макс">
+                                <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 3.5C16.694 3.5 20.5 7.306 20.5 12c0 4.694-3.806 8.5-8.5 8.5-1.42 0-2.76-.35-3.94-.97l-3.21 1.07a.8.8 0 0 1-1.02-.99l.86-3.15C4.07 15.24 3.5 13.68 3.5 12 3.5 7.306 7.306 3.5 12 3.5zm0 4.8a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4z"/></svg>
+                                Max
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service: In-person -->
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-tag">Ульяновск</div>
+                    <h3>Очный приём кардиолога</h3>
+                    <p class="service-desc">
+                        Классический приём в клинике с осмотром, аускультацией 
+                        и функциональной диагностикой. Принимаю в двух клиниках:
+                    </p>
+                    <div class="clinic-addresses">
+                        <div class="clinic-item">
+                            <div class="clinic-name">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Клиника Нева
+                            </div>
+                            <div class="clinic-addr">пр-т Ленинского Комсомола, 35А</div>
+                            <a href="tel:+78422780303" class="clinic-phone">
+                                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                +7 (8422) 78-03-03
+                            </a>
+                        </div>
+                        <div class="clinic-item">
+                            <div class="clinic-name">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Клиника Фомина
+                            </div>
+                            <div class="clinic-addr">ул. Андрея Блаженного, 21</div>
+                            <a href="tel:+78422409237" class="clinic-phone">
+                                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                +7 (8422) 40-92-37
+                            </a>
+                        </div>
+                    </div>
+                    <ul class="service-includes">
+                        <li>Полный осмотр и сбор анамнеза</li>
+                        <li>Аускультация, измерение давления, пульса</li>
+                        <li>Интерпретация результатов обследований</li>
+                        <li>Индивидуальный план лечения и профилактики</li>
+                    </ul>
+                    <div class="service-bottom">
+                        <div class="service-price" data-price="inperson">от 2 500 ₽</div>
+                        <div class="cta-dual">
+                            <span class="cta-dual-label">Записаться</span>
+                            <a href="https://t.me/docbictulova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%20%C2%AB%D0%9E%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%BA%D0%B0%D1%80%D0%B4%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B0%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn tg-btn" aria-label="Telegram">
+                                <svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                                TG
+                            </a>
+                            <a href="https://max.ru/:share?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82+%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0+%C2%AB%D0%9E%D1%87%D0%BD%D1%8B%D0%B9+%D0%BF%D1%80%D0%B8%D1%91%D0%BC+%D0%BA%D0%B0%D1%80%D0%B4%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B0%C2%BB.+%D0%A5%D0%BE%D1%87%D1%83+%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C+%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn max-btn" aria-label="Макс">
+                                <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 3.5C16.694 3.5 20.5 7.306 20.5 12c0 4.694-3.806 8.5-8.5 8.5-1.42 0-2.76-.35-3.94-.97l-3.21 1.07a.8.8 0 0 1-1.02-.99l.86-3.15C4.07 15.24 3.5 13.68 3.5 12 3.5 7.306 7.306 3.5 12 3.5zm0 4.8a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4z"/></svg>
+                                Max
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service: ECG analysis -->
+                <div class="service-card reveal">
+                    <div class="service-tag">Дистанционно</div>
+                    <h3>Расшифровка ЭКГ и обследований</h3>
+                    <p class="service-desc">
+                        Пришлите результаты кардиограммы, Холтеровского мониторирования, 
+                        ЭхоКГ или анализов — получите подробную расшифровку с объяснением каждого показателя.
+                    </p>
+                    <ul class="service-includes">
+                        <li>Разбор ЭКГ, Холтера, ЭхоКГ</li>
+                        <li>Анализ липидного профиля</li>
+                        <li>Понятное объяснение на человеческом языке</li>
+                        <li>Рекомендации по дальнейшим действиям</li>
+                    </ul>
+                    <div class="service-bottom">
+                        <div class="service-price" data-price="ecg">от 800 ₽</div>
+                        <div class="cta-dual">
+                            <span class="cta-dual-label">Написать</span>
+                            <a href="https://t.me/docbictulova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%20%C2%AB%D0%A0%D0%B0%D1%81%D1%88%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%AD%D0%9A%D0%93%20%D0%B8%20%D0%BE%D0%B1%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn tg-btn" aria-label="Telegram">
+                                <svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                                TG
+                            </a>
+                            <a href="https://max.ru/:share?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82+%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0+%C2%AB%D0%A0%D0%B0%D1%81%D1%88%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BA%D0%B0+%D0%AD%D0%9A%D0%93+%D0%B8+%D0%BE%D0%B1%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9%C2%BB.+%D0%A5%D0%BE%D1%87%D1%83+%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C+%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn max-btn" aria-label="Макс">
+                                <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 3.5C16.694 3.5 20.5 7.306 20.5 12c0 4.694-3.806 8.5-8.5 8.5-1.42 0-2.76-.35-3.94-.97l-3.21 1.07a.8.8 0 0 1-1.02-.99l.86-3.15C4.07 15.24 3.5 13.68 3.5 12 3.5 7.306 7.306 3.5 12 3.5zm0 4.8a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4z"/></svg>
+                                Max
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service: Individual monthly support (NEW) -->
+                <div class="service-card featured reveal reveal-delay-1">
+                    <div class="service-tag">Премиум</div>
+                    <h3>Индивидуальное сопровождение</h3>
+                    <p class="service-desc">
+                        Персональный кардиолог на связи целый месяц. Постоянный контроль вашего состояния, 
+                        оперативные ответы на вопросы, коррекция терапии в реальном времени.
+                    </p>
+                    <ul class="service-includes">
+                        <li>Доступ к врачу в течение всего месяца</li>
+                        <li>Регулярный контроль показателей и самочувствия</li>
+                        <li>Оперативная коррекция терапии при необходимости</li>
+                        <li>Разбор всех результатов обследований за период</li>
+                        <li>Персональный план питания и физической активности</li>
+                        <li>Психологическая поддержка и снятие тревожности</li>
+                    </ul>
+                    <div class="service-bottom">
+                        <div class="service-price" data-price="monthly">от 15 000 ₽<small>/мес</small></div>
+                        <div class="cta-dual">
+                            <span class="cta-dual-label">Записаться</span>
+                            <a href="https://t.me/docbictulova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%20%C2%AB%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%28%D0%BC%D0%B5%D1%81%D1%8F%D1%87%D0%BD%D0%BE%D0%B5%29%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn tg-btn" aria-label="Telegram">
+                                <svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                                TG
+                            </a>
+                            <a href="https://max.ru/:share?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82+%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0+%C2%AB%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5+%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5+(%D0%BC%D0%B5%D1%81%D1%8F%D1%87%D0%BD%D0%BE%D0%B5)%C2%BB.+%D0%A5%D0%BE%D1%87%D1%83+%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C+%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn max-btn" aria-label="Макс">
+                                <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 3.5C16.694 3.5 20.5 7.306 20.5 12c0 4.694-3.806 8.5-8.5 8.5-1.42 0-2.76-.35-3.94-.97l-3.21 1.07a.8.8 0 0 1-1.02-.99l.86-3.15C4.07 15.24 3.5 13.68 3.5 12 3.5 7.306 7.306 3.5 12 3.5zm0 4.8a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4z"/></svg>
+                                Max
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service: Individual plan -->
+                <div class="service-card span-full reveal">
+                    <div class="service-tag">Комплексно</div>
+                    <h3>Индивидуальный план профилактики</h3>
+                    <p class="service-desc">
+                        Полная оценка вашего сердечно-сосудистого риска и персональная стратегия: 
+                        от обследований и питания до программы физической активности и наблюдения.
+                    </p>
+                    <ul class="service-includes">
+                        <li>Оценка факторов риска по шкалам SCORE2</li>
+                        <li>Персональный план обследований</li>
+                        <li>Рекомендации по образу жизни и питанию</li>
+                        <li>Стратегия долгосрочного наблюдения</li>
+                    </ul>
+                    <div class="service-bottom">
+                        <div class="service-price" data-price="prevention">от 2 000 ₽</div>
+                        <div class="cta-dual">
+                            <span class="cta-dual-label">Заказать</span>
+                            <a href="https://t.me/docbictulova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%20%C2%AB%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%BB%D0%B0%D0%BD%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn tg-btn" aria-label="Telegram">
+                                <svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                                TG
+                            </a>
+                            <a href="https://max.ru/:share?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82+%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0+%C2%AB%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9+%D0%BF%D0%BB%D0%B0%D0%BD+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8%C2%BB.+%D0%A5%D0%BE%D1%87%D1%83+%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C+%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" class="cta-dual-btn max-btn" aria-label="Макс">
+                                <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 3.5C16.694 3.5 20.5 7.306 20.5 12c0 4.694-3.806 8.5-8.5 8.5-1.42 0-2.76-.35-3.94-.97l-3.21 1.07a.8.8 0 0 1-1.02-.99l.86-3.15C4.07 15.24 3.5 13.68 3.5 12 3.5 7.306 7.306 3.5 12 3.5zm0 4.8a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4z"/></svg>
+                                Max
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== HOW IT WORKS ======================== -->
+    <section class="section how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Как это работает</span>
+                <h2 class="section-title reveal reveal-delay-1">Четыре шага к здоровому сердцу</h2>
+                <p class="section-subtitle reveal reveal-delay-2">
+                    Простой и понятный процесс — от первого сообщения до результата
+                </p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card reveal">
+                    <div class="step-number">01</div>
+                    <h3>Напишите в Telegram или Max</h3>
+                    <p>Опишите свою ситуацию, задайте вопрос или просто скажите «хочу на консультацию»</p>
+                </div>
+                <div class="step-card reveal reveal-delay-1">
+                    <div class="step-number">02</div>
+                    <h3>Согласуем формат</h3>
+                    <p>Вместе выберем удобное время и формат: онлайн по видеосвязи или очный визит в Ульяновске</p>
+                </div>
+                <div class="step-card reveal reveal-delay-2">
+                    <div class="step-number">03</div>
+                    <h3>Проведём консультацию</h3>
+                    <p>Детально разберём вашу ситуацию, обследования и назначения. Отвечу на все вопросы</p>
+                </div>
+                <div class="step-card reveal reveal-delay-3">
+                    <div class="step-number">04</div>
+                    <h3>Получите план</h3>
+                    <p>Письменное заключение с конкретными рекомендациями, назначениями и планом наблюдения</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== REVIEWS ======================== -->
+    <section class="section reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Отзывы пациентов</span>
+                <h2 class="section-title reveal reveal-delay-1">Что говорят те, кто уже обращался</h2>
+                <p class="section-subtitle reveal reveal-delay-2">
+                    Реальные отзывы с независимых площадок — ПроДокторов, СберЗдоровье, Яндекс.Здоровье
+                </p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal">
+                    <div class="review-quote">"</div>
+                    <div class="review-stars">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="review-text">
+                        Наталья Евгеньевна очень внимательно выслушала, подробно разобрала все мои анализы и ЭКГ. 
+                        Впервые мне объяснили, что означает каждая строчка в заключении. Терапию подобрала без лишних препаратов — 
+                        давление стабилизировалось за две недели.
+                    </p>
+                    <div class="review-author">
+                        <div class="review-avatar">ЕС</div>
+                        <div>
+                            <div class="review-author-name">Елена С.</div>
+                            <div class="review-author-detail">Артериальная гипертензия</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-1">
+                    <div class="review-quote">"</div>
+                    <div class="review-stars">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="review-text">
+                        Обратился с экстрасистолией, которая пугала меня полгода. Доктор спокойно всё объяснила, 
+                        показала по Холтеру, что именно происходит и почему. Сняла тревогу, дала чёткий план. 
+                        Очень благодарен за человеческий подход.
+                    </p>
+                    <div class="review-author">
+                        <div class="review-avatar">АВ</div>
+                        <div>
+                            <div class="review-author-name">Андрей В.</div>
+                            <div class="review-author-detail">Нарушения ритма</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal reveal-delay-2">
+                    <div class="review-quote">"</div>
+                    <div class="review-stars">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                    <p class="review-text">
+                        Консультировалась онлайн из другого города. Отправила результаты обследований в Telegram — 
+                        получила подробнейший разбор и рекомендации. Качество абсолютно на уровне очного приёма. 
+                        Редкий врач, который не назначает лишнего.
+                    </p>
+                    <div class="review-author">
+                        <div class="review-avatar">МК</div>
+                        <div>
+                            <div class="review-author-name">Марина К.</div>
+                            <div class="review-author-detail">Онлайн-консультация</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FAQ ======================== -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Частые вопросы</span>
+                <h2 class="section-title reveal reveal-delay-1">Ответы на то, что спрашивают чаще всего</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal" data-faq>
+                    <div class="faq-question">
+                        <h3>Как проходит онлайн-консультация?</h3>
+                        <div class="faq-toggle">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Вы пишете мне в Telegram или WhatsApp, описываете жалобы и присылаете результаты обследований (ЭКГ, анализы, УЗИ сердца и т.д.). 
+                            Мы договариваемся об удобном времени, и я провожу полноценную консультацию по видеосвязи или в переписке. 
+                            По итогу вы получаете письменное заключение с рекомендациями. Качество ничем не уступает очному приёму — вся разница только в отсутствии физического осмотра.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-1" data-faq>
+                    <div class="faq-question">
+                        <h3>Можно ли прислать ЭКГ для расшифровки без полной консультации?</h3>
+                        <div class="faq-toggle">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Да, это отдельная услуга. Вы присылаете фотографию или скан ЭКГ (желательно в хорошем качестве), и я даю подробную расшифровку с объяснением каждого параметра. 
+                            Если на кардиограмме обнаружу что-то, требующее внимания, — сразу расскажу, какие шаги нужно предпринять.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-2" data-faq>
+                    <div class="faq-question">
+                        <h3>Что значит «доказательная медицина»?</h3>
+                        <div class="faq-toggle">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Это подход, при котором каждое назначение основано на результатах масштабных клинических исследований, а не на «опыте» или «интуиции». 
+                            Я не назначаю препараты с недоказанной эффективностью (так называемые «фуфломицины» — милдронат, рибоксин и подобные) и всегда опираюсь на актуальные клинические рекомендации 
+                            Российского кардиологического общества и Европейского общества кардиологов.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-3" data-faq>
+                    <div class="faq-question">
+                        <h3>Мне обязательно принимать статины? Это безопасно?</h3>
+                        <div class="faq-toggle">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Статины — одни из самых изученных и безопасных препаратов в кардиологии. Они достоверно снижают риск инфаркта и инсульта. 
+                            Нужны ли они именно вам — зависит от уровня холестерина, наличия других факторов риска и общей картины. 
+                            На консультации я рассчитаю ваш индивидуальный риск и объясню, есть ли показания к приёму, какой препарат подойдёт и чего ожидать.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item reveal" data-faq>
+                    <div class="faq-question">
+                        <h3>Вы принимаете пациентов из других городов?</h3>
+                        <div class="faq-toggle">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Да, онлайн-консультации доступны из любой точки России и мира. Это один из самых востребованных форматов — 
+                            вы получаете полноценную консультацию кардиолога, не выходя из дома. Всё, что нужно — мессенджер и результаты ваших обследований.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-1" data-faq>
+                    <div class="faq-question">
+                        <h3>Как подготовиться к консультации?</h3>
+                        <div class="faq-toggle">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Соберите все имеющиеся результаты обследований: ЭКГ, анализы крови (особенно липидный профиль), заключения УЗИ сердца, 
+                            выписки из стационаров, список принимаемых препаратов. Чем больше информации — тем точнее будут мои рекомендации. 
+                            Если чего-то нет — не страшно, разберёмся на приёме и составим план обследования.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== CTA ======================== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content reveal">
+                <div class="cta-heart">
+                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <h2>Ваше сердце не может ждать</h2>
+                <p>
+                    Не откладывайте вопросы о здоровье на потом. 
+                    Напишите мне — и мы вместе разберёмся в вашей ситуации.
+                </p>
+                <div class="cta-actions">
+                    <a href="https://t.me/docbictulova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" class="btn btn-primary btn-pulse">
+                        Написать в Telegram
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                    </a>
+                    <a href="https://t.me/Cardio_Mir" target="_blank" class="btn btn-outline">
+                        Читать канал «Кардио мир»
+                    </a>
+                </div>
+                <!-- Social links bar -->
+                <div class="social-links-bar">
+                    <a href="https://vk.com/doc_bictulova" target="_blank" class="social-link">
+                        <svg viewBox="0 0 24 24"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.391 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.12-5.339-3.202-2.17-3.04-2.763-5.32-2.763-5.778 0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.847 2.458 2.272 4.612 2.865 4.612.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.746c.373 0 .508.203.508.644v3.473c0 .373.17.508.271.508.22 0 .407-.135.813-.542 1.253-1.406 2.153-3.574 2.153-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.271.525.644-.22 1.017-2.357 4.036-2.357 4.036-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/></svg>
+                        ВКонтакте
+                    </a>
+                    <a href="https://ok.ru/group/70000038198624" target="_blank" class="social-link">
+                        <svg viewBox="0 0 24 24"><path d="M12 7.2a2.4 2.4 0 1 1 0 4.8 2.4 2.4 0 0 1 0-4.8M12 4.8a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zm3.47 11.57a7.7 7.7 0 0 1-2.32.81l2.42 2.42a1.2 1.2 0 0 1-1.7 1.7L12 19.42 10.13 21.3a1.2 1.2 0 1 1-1.7-1.7l2.43-2.42a7.7 7.7 0 0 1-2.33-.81 1.2 1.2 0 1 1 1.2-2.08 5.3 5.3 0 0 0 4.54 0 1.2 1.2 0 1 1 1.2 2.08z"/></svg>
+                        Одноклассники
+                    </a>
+                    <a href="https://www.instagram.com/kardiolog_biktulova" target="_blank" class="social-link">
+                        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                        Instagram
+                    </a>
+                    <a href="https://max.ru/channel_docbiktulova" target="_blank" class="social-link">
+                        <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 3.5C16.694 3.5 20.5 7.306 20.5 12c0 4.694-3.806 8.5-8.5 8.5-1.42 0-2.76-.35-3.94-.97l-3.21 1.07a.8.8 0 0 1-1.02-.99l.86-3.15C4.07 15.24 3.5 13.68 3.5 12 3.5 7.306 7.306 3.5 12 3.5zm0 4.8a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4z"/></svg>
+                        Макс
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-heart">
+                            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        </div>
+                        Кардио мир
+                    </div>
+                    <p>
+                        Авторский блог и практика врача-кардиолога Натальи Биктуловой. 
+                        Доказательная медицина, понятные объяснения, честный подход к вашему здоровью.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#about">О враче</a></li>
+                        <li><a href="#specializations">Направления</a></li>
+                        <li><a href="#services">Услуги и цены</a></li>
+                        <li><a href="#reviews">Отзывы</a></li>
+                        <li><a href="#faq">Вопросы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Очный приём</h4>
+                    <ul>
+                        <li style="margin-bottom:12px">
+                            <strong style="color:var(--white);font-size:0.88rem;display:block;margin-bottom:2px">Клиника Нева</strong>
+                            пр-т Ленинского Комсомола, 35А<br>
+                            <a href="tel:+78422780303" class="footer-phone">+7 (8422) 78-03-03</a>
+                        </li>
+                        <li>
+                            <strong style="color:var(--white);font-size:0.88rem;display:block;margin-bottom:2px">Клиника Фомина</strong>
+                            ул. Андрея Блаженного, 21<br>
+                            <a href="tel:+78422409237" class="footer-phone">+7 (8422) 40-92-37</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Соцсети и контакты</h4>
+                    <ul>
+                        <li><a href="https://t.me/Cardio_Mir" target="_blank">Telegram-канал</a></li>
+                        <li><a href="https://t.me/docbictulova" target="_blank">Написать врачу</a></li>
+                        <li><a href="https://vk.com/doc_bictulova" target="_blank">ВКонтакте</a></li>
+                        <li><a href="https://ok.ru/group/70000038198624" target="_blank">Одноклассники</a></li>
+                        <li><a href="https://www.instagram.com/kardiolog_biktulova" target="_blank">Instagram</a></li>
+                        <li><a href="https://max.ru/channel_docbiktulova" target="_blank">Макс</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2024–2026 Кардио❤️мир · Биктулова Н.Е. · <a href="#" id="openOffer" style="color:rgba(255,255,255,0.6);text-decoration:underline;text-underline-offset:3px;transition:color .3s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.6)'">Договор оферты</a></span>
+                <div class="footer-socials">
+                    <!-- Telegram -->
+                    <a href="https://t.me/Cardio_Mir" target="_blank" class="footer-social" aria-label="Telegram">
+                        <svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                    </a>
+                    <!-- VK -->
+                    <a href="https://vk.com/doc_bictulova" target="_blank" class="footer-social" aria-label="ВКонтакте">
+                        <svg viewBox="0 0 24 24"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.391 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.12-5.339-3.202-2.17-3.04-2.763-5.32-2.763-5.778 0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.847 2.458 2.272 4.612 2.865 4.612.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.746c.373 0 .508.203.508.644v3.473c0 .373.17.508.271.508.22 0 .407-.135.813-.542 1.253-1.406 2.153-3.574 2.153-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.271.525.644-.22 1.017-2.357 4.036-2.357 4.036-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/></svg>
+                    </a>
+                    <!-- OK -->
+                    <a href="https://ok.ru/group/70000038198624" target="_blank" class="footer-social" aria-label="Одноклассники">
+                        <svg viewBox="0 0 24 24"><path d="M12 7.2a2.4 2.4 0 1 1 0 4.8 2.4 2.4 0 0 1 0-4.8M12 4.8a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zm3.47 11.57a7.7 7.7 0 0 1-2.32.81l2.42 2.42a1.2 1.2 0 0 1-1.7 1.7L12 19.42 10.13 21.3a1.2 1.2 0 1 1-1.7-1.7l2.43-2.42a7.7 7.7 0 0 1-2.33-.81 1.2 1.2 0 1 1 1.2-2.08 5.3 5.3 0 0 0 4.54 0 1.2 1.2 0 1 1 1.2 2.08z"/></svg>
+                    </a>
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/kardiolog_biktulova" target="_blank" class="footer-social" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                    </a>
+                    <!-- Max -->
+                    <a href="https://max.ru/channel_docbiktulova" target="_blank" class="footer-social" aria-label="Макс">
+                        <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 3.5C16.694 3.5 20.5 7.306 20.5 12c0 4.694-3.806 8.5-8.5 8.5-1.42 0-2.76-.35-3.94-.97l-3.21 1.07a.8.8 0 0 1-1.02-.99l.86-3.15C4.07 15.24 3.5 13.68 3.5 12 3.5 7.306 7.306 3.5 12 3.5zm0 4.8a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================== OFFER MODAL ======================== -->
+    <div class="modal-overlay" id="offerModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Договор публичной оферты</h2>
+                <button class="modal-close" id="closeModal" aria-label="Закрыть">
+                    <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Договор публичной оферты на оказание информационно-консультационных услуг</strong></p>
+                <p>г. Ульяновск<br>Дата публикации: 01.01.2024<br>Действующая редакция</p>
+
+                <h3>1. Общие положения</h3>
+                <p>1.1. Настоящий документ является официальным предложением (публичной офертой) Биктуловой Натальи Евгеньевны, врача-кардиолога (далее — «Исполнитель»), адресованным любому физическому лицу (далее — «Заказчик»), и содержит все существенные условия оказания информационно-консультационных услуг в области кардиологии.</p>
+                <p>1.2. В соответствии со ст. 437 Гражданского кодекса Российской Федерации данный документ является публичной офертой. Полным и безоговорочным акцептом настоящей оферты является оплата Заказчиком услуг Исполнителя.</p>
+                <p>1.3. Осуществляя акцепт настоящей оферты, Заказчик подтверждает, что ознакомлен, согласен и полностью принимает все условия настоящего Договора.</p>
+
+                <h3>2. Предмет договора</h3>
+                <p>2.1. Исполнитель обязуется оказать, а Заказчик — оплатить информационно-консультационные услуги в области кардиологии, функциональной диагностики и профилактики сердечно-сосудистых заболеваний.</p>
+                <p>2.2. Перечень услуг:</p>
+                <ul>
+                    <li>Онлайн-консультация кардиолога (через Telegram, WhatsApp, Zoom);</li>
+                    <li>Расшифровка и интерпретация результатов обследований (ЭКГ, Холтер, ЭхоКГ, анализы);</li>
+                    <li>Коррекция и подбор лекарственной терапии;</li>
+                    <li>Составление индивидуального плана обследования и профилактики;</li>
+                    <li>Иные информационно-консультационные услуги по согласованию сторон.</li>
+                </ul>
+                <p>2.3. Услуги носят информационно-консультационный характер и не заменяют очный осмотр врача в случаях, требующих неотложной медицинской помощи.</p>
+
+                <h3>3. Стоимость услуг и порядок оплаты</h3>
+                <p>3.1. Стоимость услуг определяется в соответствии с действующим прайс-листом Исполнителя, размещённым на данном сайте и/или согласованным с Заказчиком индивидуально.</p>
+                <p>3.2. Оплата производится в российских рублях путём перевода на реквизиты Исполнителя до начала оказания услуг, если иное не согласовано сторонами.</p>
+                <p>3.3. Исполнитель вправе изменять стоимость услуг, уведомив об этом путём обновления информации на сайте. Изменение стоимости не распространяется на уже оплаченные услуги.</p>
+
+                <h3>4. Порядок оказания услуг</h3>
+                <p>4.1. Запись на консультацию осуществляется через мессенджеры Telegram или WhatsApp по контактам, указанным на сайте.</p>
+                <p>4.2. Заказчик предоставляет Исполнителю необходимую информацию о состоянии здоровья, результаты обследований и иные сведения, необходимые для оказания услуг.</p>
+                <p>4.3. Исполнитель оказывает услуги лично, в согласованное сторонами время и в выбранном формате (видеозвонок, переписка, аудиозвонок).</p>
+                <p>4.4. По итогам консультации Заказчик получает устные и/или письменные рекомендации.</p>
+
+                <h3>5. Права и обязанности сторон</h3>
+                <p>5.1. Исполнитель обязуется:</p>
+                <ul>
+                    <li>Оказывать услуги качественно, в соответствии с принципами доказательной медицины и действующими клиническими рекомендациями;</li>
+                    <li>Соблюдать конфиденциальность персональных данных и медицинской информации Заказчика;</li>
+                    <li>Информировать Заказчика о необходимости очного обращения к врачу в случаях, когда дистанционная консультация недостаточна.</li>
+                </ul>
+                <p>5.2. Заказчик обязуется:</p>
+                <ul>
+                    <li>Предоставлять достоверную информацию о состоянии своего здоровья;</li>
+                    <li>Своевременно оплачивать услуги Исполнителя;</li>
+                    <li>Понимать, что рекомендации Исполнителя носят информационно-консультационный характер, а решение о применении тех или иных методов лечения Заказчик принимает самостоятельно и под свою ответственность.</li>
+                </ul>
+
+                <h3>6. Ответственность сторон</h3>
+                <p>6.1. Исполнитель не несёт ответственности за последствия самостоятельного применения Заказчиком полученных рекомендаций без контроля лечащего врача.</p>
+                <p>6.2. Исполнитель не несёт ответственности за результаты лечения, назначенного иными медицинскими специалистами.</p>
+                <p>6.3. В случае невозможности проведения консультации в согласованное время по вине Исполнителя, консультация переносится на другое удобное время или производится возврат оплаты.</p>
+
+                <h3>7. Возврат денежных средств</h3>
+                <p>7.1. В случае отмены консультации Заказчиком не менее чем за 24 часа до согласованного времени — производится полный возврат оплаты.</p>
+                <p>7.2. При отмене менее чем за 24 часа — возврат производится за вычетом 50% стоимости услуги.</p>
+                <p>7.3. После начала оказания услуги возврат не производится.</p>
+
+                <h3>8. Конфиденциальность</h3>
+                <p>8.1. Исполнитель обязуется не разглашать персональные данные и медицинскую информацию Заказчика третьим лицам без его письменного согласия, за исключением случаев, предусмотренных законодательством РФ.</p>
+                <p>8.2. Обработка персональных данных осуществляется в соответствии с Федеральным законом № 152-ФЗ «О персональных данных».</p>
+
+                <h3>9. Срок действия и изменение условий</h3>
+                <p>9.1. Настоящая оферта вступает в силу с момента её публикации на сайте и действует до момента отзыва Исполнителем.</p>
+                <p>9.2. Исполнитель оставляет за собой право вносить изменения в условия оферты. Изменения вступают в силу с момента публикации новой редакции на сайте.</p>
+
+                <h3>10. Реквизиты Исполнителя</h3>
+                <p><strong>Биктулова Наталья Евгеньевна</strong><br>
+                Врач-кардиолог, аритмолог, специалист по функциональной диагностике<br>
+                г. Ульяновск<br>
+                Telegram: <a href="https://t.me/docbictulova" target="_blank" style="color:var(--blue);text-decoration:underline">@docbictulova</a><br>
+                Telegram-канал: <a href="https://t.me/Cardio_Mir" target="_blank" style="color:var(--blue);text-decoration:underline">@Cardio_Mir</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================== FLOATING CTA ======================== -->
+    <div class="floating-cta" id="floatingCta">
+        <a href="https://t.me/docbictulova?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            Записаться
+        </a>
+    </div>
+
+    <!-- ======================== JAVASCRIPT ======================== -->
+    <script>
+        // ========== Header scroll effect ==========
+        const header = document.getElementById('header');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > 80) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            lastScroll = currentScroll;
+        });
+
+        // ========== Mobile navigation ==========
+        const burger = document.getElementById('burger');
+        const mobileNav = document.getElementById('mobileNav');
+
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            mobileNav.classList.toggle('active');
+            document.body.style.overflow = mobileNav.classList.contains('active') ? 'hidden' : '';
+        });
+
+        document.querySelectorAll('[data-nav]').forEach(link => {
+            link.addEventListener('click', () => {
+                burger.classList.remove('active');
+                mobileNav.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // ========== Reveal on scroll ==========
+        const revealElements = document.querySelectorAll('.reveal');
+        const ecgDividers = document.querySelectorAll('[data-ecg]');
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+        ecgDividers.forEach(el => revealObserver.observe(el));
+
+        // ========== Floating CTA ==========
+        const floatingCta = document.getElementById('floatingCta');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 600) {
+                floatingCta.classList.add('visible');
+            } else {
+                floatingCta.classList.remove('visible');
+            }
+        });
+
+        // ========== FAQ Accordion ==========
+        document.querySelectorAll('[data-faq]').forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const answer = item.querySelector('.faq-answer');
+
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+
+                // Close all
+                document.querySelectorAll('[data-faq]').forEach(i => {
+                    i.classList.remove('active');
+                    i.querySelector('.faq-answer').style.maxHeight = '0';
+                });
+
+                // Open clicked (if it wasn't active)
+                if (!isActive) {
+                    item.classList.add('active');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            });
+        });
+
+        // ========== ECG Canvas Animation ==========
+        const canvas = document.getElementById('ecgCanvas');
+        const ctx = canvas.getContext('2d');
+        let animFrame;
+
+        function resizeCanvas() {
+            canvas.width = canvas.offsetWidth * (window.devicePixelRatio || 1);
+            canvas.height = canvas.offsetHeight * (window.devicePixelRatio || 1);
+            ctx.scale(window.devicePixelRatio || 1, window.devicePixelRatio || 1);
+        }
+
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        // ECG wave generator
+        const ecgData = {
+            speed: 1.5,
+            offset: 0,
+            amplitude: 40,
+            baseY: canvas.offsetHeight * 0.5
+        };
+
+        function getEcgY(x) {
+            const period = 220;
+            const pos = ((x + ecgData.offset) % period + period) % period;
+
+            // Flat baseline
+            if (pos < 100) return 0;
+            // P wave
+            if (pos < 120) return -Math.sin((pos - 100) / 20 * Math.PI) * 8;
+            // Flat
+            if (pos < 130) return 0;
+            // Q dip
+            if (pos < 138) return ((pos - 130) / 8) * 10;
+            // R spike up
+            if (pos < 148) return 10 - ((pos - 138) / 10) * 50;
+            // S dip
+            if (pos < 158) return -40 + ((pos - 148) / 10) * 50;
+            // Flat
+            if (pos < 175) return 10 - ((pos - 158) / 17) * 10;
+            // T wave
+            if (pos < 200) return -Math.sin((pos - 175) / 25 * Math.PI) * 12;
+            // Return to baseline
+            return 0;
+        }
+
+        function drawEcg() {
+            const w = canvas.offsetWidth;
+            const h = canvas.offsetHeight;
+
+            ctx.clearRect(0, 0, w, h);
+
+            // Draw ECG line
+            ctx.beginPath();
+            ctx.strokeStyle = 'rgba(230, 57, 70, 0.4)';
+            ctx.lineWidth = 2;
+            ctx.lineJoin = 'round';
+            ctx.lineCap = 'round';
+
+            const baseY = h * 0.55;
+
+            for (let x = 0; x <= w; x += 1) {
+                const y = baseY + getEcgY(x);
+                if (x === 0) {
+                    ctx.moveTo(x, y);
+                } else {
+                    ctx.lineTo(x, y);
+                }
+            }
+            ctx.stroke();
+
+            // Glow effect
+            ctx.beginPath();
+            ctx.strokeStyle = 'rgba(230, 57, 70, 0.12)';
+            ctx.lineWidth = 8;
+
+            for (let x = 0; x <= w; x += 1) {
+                const y = baseY + getEcgY(x);
+                if (x === 0) {
+                    ctx.moveTo(x, y);
+                } else {
+                    ctx.lineTo(x, y);
+                }
+            }
+            ctx.stroke();
+
+            ecgData.offset -= ecgData.speed;
+            animFrame = requestAnimationFrame(drawEcg);
+        }
+
+        drawEcg();
+
+        // ========== Offer Modal ==========
+        const offerModal = document.getElementById('offerModal');
+        const openOffer = document.getElementById('openOffer');
+        const closeModal = document.getElementById('closeModal');
+
+        function openOfferModal(e) {
+            e.preventDefault();
+            offerModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeOfferModal() {
+            offerModal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        openOffer.addEventListener('click', openOfferModal);
+        closeModal.addEventListener('click', closeOfferModal);
+        offerModal.addEventListener('click', (e) => {
+            if (e.target === offerModal) closeOfferModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && offerModal.classList.contains('active')) closeOfferModal();
+        });
+
+        // ========== Smooth scroll for anchor links ==========
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerHeight = header.offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight - 20;
+                    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // ========== Counter animation for hero stats ==========
+        const statNumbers = document.querySelectorAll('.hero-stat-number');
+        let statsCounted = false;
+
+        function animateCounter(el, target, duration = 1500) {
+            const start = 0;
+            const startTime = performance.now();
+            const isFloat = target % 1 !== 0;
+
+            function update(currentTime) {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const easeOut = 1 - Math.pow(1 - progress, 3);
+                const current = start + (target - start) * easeOut;
+
+                if (isFloat) {
+                    el.textContent = current.toFixed(1);
+                } else {
+                    el.textContent = Math.floor(current);
+                }
+
+                if (progress < 1) {
+                    requestAnimationFrame(update);
+                }
+            }
+
+            requestAnimationFrame(update);
+        }
+
+        const heroObserver = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting && !statsCounted) {
+                statsCounted = true;
+                statNumbers.forEach(el => {
+                    const text = el.textContent.trim();
+                    const numMatch = text.match(/[\d.]+/);
+                    if (numMatch) {
+                        const target = parseFloat(numMatch[0]);
+                        const suffix = text.replace(numMatch[0], '');
+                        animateCounter(el, target, 2000);
+                        setTimeout(() => {
+                            if (suffix.includes('+')) {
+                                el.innerHTML = (target % 1 !== 0 ? target.toFixed(1) : target) + '<small>+</small>';
+                            }
+                        }, 2100);
+                    }
+                });
+            }
+        }, { threshold: 0.5 });
+
+        const heroStats = document.querySelector('.hero-stats');
+        if (heroStats) heroObserver.observe(heroStats);
+    </script>
+</body>
+</html>
